@@ -1,1 +1,1 @@
-Litquidity, a Robinhood clone, is an investing app that simulates a stock trading experience.
+Litquidity, a [Robinhood](https://www.robinhood.com/) clone, is an investing app that simulates a stock trading experience.
