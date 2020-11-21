@@ -29,6 +29,7 @@ Minimum Viable Product Feature List
 
 * Users can search for stocks based off of key terms
 * Users can see details about the stock, including company description, share price and key statistics 
+* Users buy or sell stocks from the search results view
 
 ## 6. Production README
 
